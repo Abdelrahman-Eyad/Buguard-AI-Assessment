@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "buguard_ai"
+version = "0.1.0"
+description = "BugGuard Track B AI asset management analysis API"
+authors = ["Buguard Intern <intern@buguard.example>"]
+license = "MIT"
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.111.1"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+psycopg = {version = "^3.2.0", extras = ["binary"]}
+asyncpg = "^0.27.0"
+sqlalchemy = "^2.0.35"
+alembic = "^1.12.0"
+pydantic = "^2.8.0"
+langchain = "^0.1.0"
+openai = "^1.0.0"
+python-dotenv = "^1.0.0"
+httpx = "^0.28.0"
+python-multipart = "^0.0.8"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.4.0"
+pytest-asyncio = "^1.4.0"
+black = "^24.10.0"
+ruff = "^0.0.281"
+
+[build-system]
+requires = ["poetry-core>=1.5.0"]
+build-backend = "poetry.core.masonry.api"

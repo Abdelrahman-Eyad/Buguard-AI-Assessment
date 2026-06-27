@@ -1,0 +1,7 @@
+fastapi==0.111.1
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.35
+pydantic==2.8.0
+pydantic-settings==2.8.0
+python-dotenv==1.0.0
+pytest==8.4.0
